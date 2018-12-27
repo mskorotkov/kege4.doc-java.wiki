@@ -37,7 +37,7 @@ long count = IntStream.rangeClosed(1033, 7737)
 ```
 **Шаг 2.** Создадим **IntStream** со значениями от 1033 до 7737. Чередой операций **filter()** сделаем выборку чисел (учитывая все условия задачи), а вызовом операции **max()** найдём максимальное из них:
 ```java
-int max = IntStream.range(startValue, endValue + 1)
+int max = IntStream.rangeClosed(1033, 7737)
         .filter(num -> num % 5 == 0)
         .filter(num -> num % 11 != 0)
         .filter(num -> num % 17 != 0)
